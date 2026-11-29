@@ -28,7 +28,7 @@
 > *Computer Science Engineering (AI & Data Science) undergraduate at **Dayanand Sagar University, Bangalore** passionate about turning code, data, and AI prompts into practical software.*
 
 - 🎓 **Education:** CSE (**Artificial Intelligence & Data Science**) @ DSU Bangalore
-- 💻 **Core Stack:** Building with **Python**, **C / C++**, **SQL**, and **Web Fundamentals (HTML5, CSS3, JavaScript)**
+- 💻 **Core Stack:** Building with **Python**, **C / C++**, **SQL**, and **Web Fundamentals (HTML5, CSS3, JavaScript, Node.js, MonngoDB, Sql, Express.js, React.js, Docker, Kubernates)**
 - 🤖 **AI Focus:** Exploring **Prompt Engineering**, AI workflows, and applied data science
 - 🌱 **Currently Learning:** Data Structures & Algorithms (C++ / Python) and shipping end-to-end projects
 - 🤝 **Open To:** Collaborating on web & AI builds, hackathons, and learning opportunities
