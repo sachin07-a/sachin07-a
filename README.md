@@ -3,7 +3,9 @@
 </p>
 
 ## 🧑‍💻 About Me
+## 🧑‍💻 About Me
 
+```python
 class Sachin:
     def __init__(self):
         self.location = "Bangalore, India"
@@ -14,6 +16,7 @@ class Sachin:
 
     def status(self) -> str:
         return "Learning DSA, experimenting with AI, and shipping projects on GitHub."
+```
 
 
 <details>
