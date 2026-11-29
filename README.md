@@ -40,3 +40,12 @@ sachin = {
 - [ ] Data Structures & Algorithms in `C++` / `Python`
 - [ ] AI & Data Science (`NumPy`, `Pandas`, `Scikit-learn`, `LLMs`)
 - [ ] Shipping 3+ documented projects on GitHub
+- [ ] 
+
+## 📈 Activity Graph
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sachin07-a&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  </a>
+</p>
