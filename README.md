@@ -1,40 +1,71 @@
+<div align="center">
+
+# Hi, I'm Sachin 👋
+
+🎓 **Computer Science Engineering (AI-DS)** Student at **Dayanand Sagar University (DSU)**<br>
+📍 Bangalore, India
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=CSE+(AI+%26+DS)+Student+%40+DSU+Bangalore;Python+%7C+C%2B%2B+%7C+SQL+%7C+Web+Dev;Exploring+AI+%26+Prompt+Engineering" alt="Typing SVG" />
 </p>
 
-## 🧑‍💻 About Me
-```python
-class Sachin:
-    def __init__(self):
-        self.location = "Bangalore, India"
-        self.major = "CSE (AI & Data Science) @ DSU"
-        self.stack = ["Python", "C", "C++", "SQL", "HTML5", "CSS3", "JavaScript"]
-        self.interests = ["Artificial Intelligence", "Data Science", "Prompt Engineering"]
-        self.open_to = ["Projects", "Hackathons", "Collaborations"]
+<p align="center">
+  <a href="https://www.linkedin.com/in/sachin-a-23a585429/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:108.pixell@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=sachin07-a&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
-    def status(self) -> str:
-        return "Learning DSA, experimenting with AI, and shipping projects on GitHub."
-```
+</div>
 
+---
 
-<details>
-<summary><b>🧰 Dev Tools & Coding Profiles (Click to expand)</b></summary>
-<br>
+## 👋 About Me
 
-**Tools & Environments**
-<p>
+> *Computer Science Engineering (AI & Data Science) undergraduate at **Dayanand Sagar University, Bangalore** passionate about turning code, data, and AI prompts into practical software.*
+
+- 🎓 **Education:** CSE (**Artificial Intelligence & Data Science**) @ DSU Bangalore
+- 💻 **Core Stack:** Building with **Python**, **C / C++**, **SQL**, and **Web Fundamentals (HTML5, CSS3, JavaScript)**
+- 🤖 **AI Focus:** Exploring **Prompt Engineering**, AI workflows, and applied data science
+- 🌱 **Currently Learning:** Data Structures & Algorithms (C++ / Python) and shipping end-to-end projects
+- 🤝 **Open To:** Collaborating on web & AI builds, hackathons, and learning opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <strong>Languages & Database</strong><br><br>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+<p align="center">
+  <strong>Web, AI & Developer Tools</strong><br><br>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Prompting-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Prompting" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-**Coding Profiles** *(replace links with yours)*
-- 🟡 [LeetCode](https://leetcode.com/YOUR_LEETCODE_USERNAME)
-- 📊 [Kaggle](https://www.kaggle.com/YOUR_KAGGLE_USERNAME)
-- 🟢 [HackerRank](https://www.hackerrank.com/YOUR_HACKERRANK_USERNAME)
+---
 
-</details>
+## 🚀 Featured Projects
+
+| Project | Description | Tech | Link |
+| :--- | :--- | :--- | :--- |
+| **UI-PAGE-4** | Swiggy landing page UI clone built with HTML & Tailwind CSS | `HTML` · `CSS` | [View Repo](https://github.com/sachin07-a/UI-PAGE-4) |
+| **LEETCODE** | Data Structures & Algorithms problem-solving practice | `C++` | [View Repo](https://github.com/sachin07-a/LEETCODE) |
+
+---
 
 ## 🎯 Current Focus
 
@@ -42,21 +73,40 @@ class Sachin:
 - [x] Web Foundations (`HTML5`, `CSS3`, `JavaScript`)
 - [ ] Data Structures & Algorithms in `C++` / `Python`
 - [ ] AI & Data Science (`NumPy`, `Pandas`, `Scikit-learn`, `LLMs`)
-- [ ] Shipping 3+ documented projects on GitHub
-- [ ] 
+- [ ] Shipping well-documented AI & full-stack projects on GitHub
 
-## 🐍 Contribution Snake
+---
+
+## 📊 GitHub Stats & Streak
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sachin07-a/sachin07-a/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sachin07-a/sachin07-a/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sachin07-a/sachin07-a/output/github-snake.svg" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=sachin07-a&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin07-a&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/sachin07-a/sachin07-a/raw/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/sachin07-a/sachin07-a/raw/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://github.com/sachin07-a/sachin07-a/raw/output/github-snake.svg" />
-  </picture>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sachin07-a&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 Activity Graph
+
+<p align="center">
+  <a href="https://github.com/sachin07-a">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sachin07-a&theme=tokyo-night&hide_border=true" alt="Sachin's GitHub Activity Graph" />
+  </a>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sachin-a-23a585429/" target="_blank">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:108.pixell@gmail.com">
+    <img src="https://img.shields.io/badge/Email%20Me-108.pixell%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
