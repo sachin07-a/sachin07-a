@@ -4,6 +4,17 @@
 
 ## 🧑‍💻 About Me
 
+class Sachin:
+    def __init__(self):
+        self.location = "Bangalore, India"
+        self.major = "CSE (AI & Data Science) @ DSU"
+        self.stack = ["Python", "C", "C++", "SQL", "HTML5", "CSS3", "JavaScript"]
+        self.interests = ["Artificial Intelligence", "Data Science", "Prompt Engineering"]
+        self.open_to = ["Projects", "Hackathons", "Collaborations"]
+
+    def status(self) -> str:
+        return "Learning DSA, experimenting with AI, and shipping projects on GitHub."
+
 
 <details>
 <summary><b>🧰 Dev Tools & Coding Profiles (Click to expand)</b></summary>
