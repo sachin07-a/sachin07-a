@@ -32,3 +32,11 @@ sachin = {
 - 🟢 [HackerRank](https://www.hackerrank.com/YOUR_HACKERRANK_USERNAME)
 
 </details>
+
+## 🎯 Current Focus
+
+- [x] Core Programming (`C`, `C++`, `Python`) & `SQL`
+- [x] Web Foundations (`HTML5`, `CSS3`, `JavaScript`)
+- [ ] Data Structures & Algorithms in `C++` / `Python`
+- [ ] AI & Data Science (`NumPy`, `Pandas`, `Scikit-learn`, `LLMs`)
+- [ ] Shipping 3+ documented projects on GitHub
