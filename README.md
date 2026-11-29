@@ -62,8 +62,11 @@
 
 | Project | Description | Tech | Link |
 | :--- | :--- | :--- | :--- |
-| **UI-PAGE-4** | Swiggy landing page UI clone built with HTML & Tailwind CSS | `HTML` · `CSS` | [View Repo](https://github.com/sachin07-a/UI-PAGE-4) |
-| **LEETCODE** | Data Structures & Algorithms problem-solving practice | `C++` | [View Repo](https://github.com/sachin07-a/LEETCODE) |
+| **ANTI-PROXY1** | Anti-Proxy Smart Attendance System using Face Biometrics & GPS Geofence | `Python` · `FastAPI` · `React` · `Vite` | [View Repo](https://github.com/sachin07-a/ANTI-PROXY1) |
+| **UI-PAGE-4** | Swiggy landing page UI clone built with HTML & Tailwind CSS | `HTML5` · `Tailwind CSS` | [View Repo](https://github.com/sachin07-a/UI-PAGE-4) |
+| **UI-PAGE-3** | Microsoft UI Clone — Modern Homepage & Navigation UI | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-3) |
+| **UI-PAGE-2** | Porsche 911 GT3 Landing Page UI handcrafted with HTML5 & CSS3 | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-2) |
+| **UI-PAGE-1** | EDUFLEX — Modern Learning Platform landing page UI with CSS Flexbox | `HTML5` · `CSS3` | [View Repo](https://github.com/sachin07-a/UI-PAGE-1) |
 
 ---
 
