@@ -72,11 +72,13 @@
 
 ## 🎯 Current Focus
 
-- [x] Core Programming (`C`, `C++`, `Python`) & `SQL`
+- [x] Core Programming (`C`, `C++`, `Python`,'Javascript')
 - [x] Web Foundations (`HTML5`, `CSS3`, `JavaScript`)
-- [ ] Data Structures & Algorithms in `C++` / `Python`
+- [ ] To build Anti-proxy Asap using python
+- [ ] Open-source and Gsoc-prep
+- [ ] Data Structures & Algorithms in `C++`
 - [ ] AI & Data Science (`NumPy`, `Pandas`, `Scikit-learn`, `LLMs`)
-- [ ] Shipping well-documented AI & full-stack projects on GitHub
+
 
 ---
 
