@@ -3,8 +3,6 @@
 </p>
 
 ## 🧑‍💻 About Me
-## 🧑‍💻 About Me
-
 ```python
 class Sachin:
     def __init__(self):
