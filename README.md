@@ -2,7 +2,7 @@
 
 # Hi, I'm Sachin 👋
 
-🎓 **Computer Science Engineering (AI-DS)** Student at **Dayanand Sagar University (DSU)**<br>
+🎓 **CSE(AI-DS)** Student at **Dayanand Sagar University (DSU)**<br>
 📍 Bangalore, India
 
 <p align="center">
