@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="308" viewBox="0 0 880 308" role="img" aria-label="About Sachin — CSE (AI &amp; Data Science) undergraduate at Dayanand Sagar University, Bangalore">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="1" y="1" width="878" height="306" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+
+  <!-- Top Kicker -->
+  <g>
+    <rect x="28" y="26" width="6" height="6" rx="1.4" fill="#E1141A"/>
+    <rect x="36" y="26" width="6" height="6" rx="1.4" fill="#F08A80"/>
+    <rect x="28" y="34" width="6" height="6" rx="1.4" fill="#F7C6BF"/>
+    <rect x="36" y="34" width="6" height="6" rx="1.4" fill="#9A0B10"/>
+    <text x="50" y="38" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7A5E5A">ABOUT ME // BIO</text>
+    <text x="852" y="38" text-anchor="end" class="mono" font-size="11.5" font-weight="500" fill="#7A5E5A">DSU · CSE (AI &amp; DS)</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="28" y1="54" x2="852" y2="54" stroke="#EAD3CC" stroke-width="1"/>
+
+  <!-- Quote Box -->
+  <rect x="28" y="70" width="824" height="54" rx="8" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="28" y="70" width="4" height="54" rx="2" fill="#E1141A"/>
+  <text x="46" y="92" class="sans" font-size="13.5" font-style="italic" fill="#7A5E5A">
+    Computer Science Engineering (AI &amp; Data Science) undergraduate at <tspan fill="#1E0B0C" font-weight="600">Dayanand Sagar University, Bangalore</tspan>
+  </text>
+  <text x="46" y="112" class="sans" font-size="13.5" font-style="italic" fill="#7A5E5A">
+    passionate about turning code, data, and AI prompts into practical software.
+  </text>
+
+  <!-- Spec Rows -->
+  <g class="mono" font-size="12" font-weight="700" letter-spacing="0.6">
+    <rect x="28" y="144" width="7" height="7" rx="1.5" fill="#E1141A"/>
+    <text x="44" y="152" fill="#E1141A">EDUCATION</text>
+    <text x="166" y="152" class="sans" font-size="13.5" font-weight="400" letter-spacing="0" fill="#1E0B0C">CSE (<tspan font-weight="700">Artificial Intelligence &amp; Data Science</tspan>) @ DSU Bangalore</text>
+
+    <rect x="28" y="176" width="7" height="7" rx="1.5" fill="#E1141A"/>
+    <text x="44" y="184" fill="#E1141A">CORE STACK</text>
+    <text x="166" y="184" class="sans" font-size="13.5" font-weight="400" letter-spacing="0" fill="#1E0B0C"><tspan font-weight="700">Python, C / C++, SQL</tspan> &amp; Web (<tspan font-weight="600">HTML5, CSS3, JS, React, Node.js, Express, MongoDB</tspan>)</text>
+
+    <rect x="28" y="208" width="7" height="7" rx="1.5" fill="#E1141A"/>
+    <text x="44" y="216" fill="#E1141A">AI FOCUS</text>
+    <text x="166" y="216" class="sans" font-size="13.5" font-weight="400" letter-spacing="0" fill="#1E0B0C">Exploring <tspan font-weight="700">Prompt Engineering</tspan>, AI workflows, and applied data science</text>
+
+    <rect x="28" y="240" width="7" height="7" rx="1.5" fill="#E1141A"/>
+    <text x="44" y="248" fill="#E1141A">LEARNING</text>
+    <text x="166" y="248" class="sans" font-size="13.5" font-weight="400" letter-spacing="0" fill="#1E0B0C">Data Structures &amp; Algorithms (C++ / Python) and shipping end-to-end projects</text>
+
+    <rect x="28" y="272" width="7" height="7" rx="1.5" fill="#E1141A"/>
+    <text x="44" y="280" fill="#E1141A">OPEN TO</text>
+    <text x="166" y="280" class="sans" font-size="13.5" font-weight="400" letter-spacing="0" fill="#1E0B0C">Collaborating on web &amp; AI builds, hackathons, and learning opportunities</text>
+  </g>
+</svg>

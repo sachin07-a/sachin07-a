@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="568" viewBox="0 0 880 568" role="img" aria-label="Featured Projects and Current Focus">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="1" y="1" width="878" height="566" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+
+  <!-- Top Kicker -->
+  <g>
+    <rect x="28" y="26" width="6" height="6" rx="1.4" fill="#E1141A"/>
+    <rect x="36" y="26" width="6" height="6" rx="1.4" fill="#F08A80"/>
+    <rect x="28" y="34" width="6" height="6" rx="1.4" fill="#F7C6BF"/>
+    <rect x="36" y="34" width="6" height="6" rx="1.4" fill="#9A0B10"/>
+    <text x="50" y="38" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7A5E5A">FEATURED PROJECTS // CURRENT FOCUS</text>
+    <text x="852" y="38" text-anchor="end" class="mono" font-size="11.5" font-weight="500" fill="#7A5E5A">6 REPOS · 2/6 DONE</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="28" y1="54" x2="852" y2="54" stroke="#EAD3CC" stroke-width="1"/>
+
+  <g transform="translate(28, 70)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">ANTI-PROXY1</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">Smart attendance system using face</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">biometrics &amp; GPS geofencing.</text>
+    <rect x="16" y="76" width="53" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="42.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">Python</text>
+    <rect x="75" y="76" width="60" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="105" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">FastAPI</text>
+    <rect x="141" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="164.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">React</text>
+    <rect x="194" y="76" width="40" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="214" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">Vite</text>
+  </g>
+  <g transform="translate(448, 70)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">REA-PLANT</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">Plant-Pomodoro focus app reverse-</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">engineered using REA-Skill.</text>
+    <rect x="16" y="76" width="40" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="36" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">CSS3</text>
+    <rect x="62" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="85.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">React</text>
+    <rect x="115" y="76" width="79" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="154.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">TypeScript</text>
+    <rect x="200" y="76" width="60" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="230" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">Node.js</text>
+  </g>
+  <g transform="translate(28, 186)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">UI-PAGE-4</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">Swiggy landing page UI clone built</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">with HTML5 &amp; Tailwind CSS.</text>
+    <rect x="16" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="39.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">HTML5</text>
+    <rect x="69" y="76" width="92" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="115" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">Tailwind CSS</text>
+  </g>
+  <g transform="translate(448, 186)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">UI-PAGE-3</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">Microsoft UI Clone — modern</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">homepage &amp; navigation UI.</text>
+    <rect x="16" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="39.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">HTML5</text>
+    <rect x="69" y="76" width="40" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="89" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">CSS3</text>
+  </g>
+  <g transform="translate(28, 302)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">UI-PAGE-2</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">Porsche 911 GT3 landing page UI</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">handcrafted with HTML5 &amp; CSS3.</text>
+    <rect x="16" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="39.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">HTML5</text>
+    <rect x="69" y="76" width="40" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="89" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">CSS3</text>
+  </g>
+  <g transform="translate(448, 302)">
+    <rect width="404" height="104" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1"/>
+    <rect x="0" y="14" width="3.5" height="20" rx="1.5" fill="#E1141A"/>
+    <text x="16" y="29" class="mono" font-size="13.5" font-weight="700" fill="#1E0B0C">UI-PAGE-1</text>
+    <text x="388" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#E1141A">REPO ↗</text>
+    <text x="16" y="50" class="sans" font-size="12" fill="#7A5E5A">EDUFLEX — modern learning platform</text>
+    <text x="16" y="66" class="sans" font-size="12" fill="#7A5E5A">landing page with CSS Flexbox.</text>
+    <rect x="16" y="76" width="47" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="39.5" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">HTML5</text>
+    <rect x="69" y="76" width="40" height="18" rx="4" fill="#F1E2DD"/>
+    <text x="89" y="88.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#9A0B10">CSS3</text>
+  </g>
+  <line x1="28" y1="424" x2="852" y2="424" stroke="#EAD3CC" stroke-width="1"/>
+  <g>
+    <rect x="28" y="442" width="6" height="6" rx="1.4" fill="#E1141A"/>
+    <rect x="36" y="442" width="6" height="6" rx="1.4" fill="#9A0B10"/>
+    <text x="50" y="449" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#7A5E5A">CURRENT FOCUS // ROADMAP</text>
+  </g>
+  <rect x="28" y="468" width="15" height="15" rx="3" fill="#E1141A"/>
+  <path d="M31.5 475.8L34.4 478.6L39.6 472.8" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="52" y="479.5" class="sans" font-size="13" font-weight="600" fill="#1E0B0C">Core Programming (C, C++, Python, JS)</text>
+  <rect x="448" y="468" width="15" height="15" rx="3" fill="#E1141A"/>
+  <path d="M451.5 475.8L454.4 478.6L459.6 472.8" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="472" y="479.5" class="sans" font-size="13" font-weight="600" fill="#1E0B0C">Web Foundations (HTML5, CSS3, JS)</text>
+  <rect x="28.75" y="498.75" width="13.5" height="13.5" rx="2.5" stroke="#E1141A" stroke-width="1.5" fill="none"/>
+  <text x="52" y="509.5" class="sans" font-size="13" font-weight="400" fill="#7A5E5A">Build ANTI-PROXY1 using Python</text>
+  <rect x="448.75" y="498.75" width="13.5" height="13.5" rx="2.5" stroke="#E1141A" stroke-width="1.5" fill="none"/>
+  <text x="472" y="509.5" class="sans" font-size="13" font-weight="400" fill="#7A5E5A">Open-source &amp; GSoC prep</text>
+  <rect x="28.75" y="528.75" width="13.5" height="13.5" rx="2.5" stroke="#E1141A" stroke-width="1.5" fill="none"/>
+  <text x="52" y="539.5" class="sans" font-size="13" font-weight="400" fill="#7A5E5A">Data Structures &amp; Algorithms in C++</text>
+  <rect x="448.75" y="528.75" width="13.5" height="13.5" rx="2.5" stroke="#E1141A" stroke-width="1.5" fill="none"/>
+  <text x="472" y="539.5" class="sans" font-size="13" font-weight="400" fill="#7A5E5A">AI &amp; Data Science (NumPy, Pandas, LLMs)</text>
+</svg>

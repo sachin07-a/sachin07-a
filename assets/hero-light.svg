@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Hi, I'm Sachin — CSE (AI &amp; DS) Student at Dayanand Sagar University (DSU), Bangalore, India">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .cursor { animation: blink 0.9s infinite; }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+    <clipPath id="clip-1">
+      <rect x="208" y="168" width="0" height="32">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0; 372; 372; 0; 0; 0"
+          keyTimes="0; 0.14; 0.27; 0.32; 0.33; 1" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip-2">
+      <rect x="208" y="168" width="0" height="32">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0; 0; 284; 284; 0; 0"
+          keyTimes="0; 0.34; 0.46; 0.60; 0.65; 1" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip-3">
+      <rect x="208" y="168" width="0" height="32">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0; 0; 176; 176; 0; 0"
+          keyTimes="0; 0.67; 0.77; 0.93; 0.98; 1" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Card Frame (matches stats-light.svg) -->
+  <rect x="1" y="1" width="878" height="258" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+
+  <!-- Top Kicker -->
+  <g>
+    <rect x="28" y="26" width="6" height="6" rx="1.4" fill="#E1141A"/>
+    <rect x="36" y="26" width="6" height="6" rx="1.4" fill="#F08A80"/>
+    <rect x="28" y="34" width="6" height="6" rx="1.4" fill="#F7C6BF"/>
+    <rect x="36" y="34" width="6" height="6" rx="1.4" fill="#9A0B10"/>
+    <text x="50" y="38" class="mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7A5E5A">PROFILE // SACHIN07-A</text>
+  </g>
+
+  <!-- Right Location Pill -->
+  <g>
+    <rect x="700" y="21" width="152" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <circle cx="714" cy="33" r="3.5" fill="#E1141A" class="dot"/>
+    <text x="725" y="37" class="mono" font-size="11" font-weight="600" letter-spacing="0.5" fill="#7A5E5A">BANGALORE, IN</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="28" y1="56" x2="852" y2="56" stroke="#EAD3CC" stroke-width="1"/>
+
+  <!-- Hero Title -->
+  <text x="440" y="108" text-anchor="middle" class="sans" font-size="38" font-weight="800" letter-spacing="-0.5" fill="#1E0B0C">
+    Hi, I'm <tspan fill="#E1141A">Sachin</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="440" y="138" text-anchor="middle" class="mono" font-size="13.5" font-weight="500" fill="#7A5E5A">
+    CSE (AI &amp; DS) Student @ <tspan fill="#1E0B0C" font-weight="700">Dayanand Sagar University (DSU)</tspan>
+  </text>
+
+  <!-- Terminal Typing Bar -->
+  <rect x="160" y="164" width="560" height="44" rx="10" fill="#F4E5DF" stroke="#EAD3CC" stroke-width="1.2"/>
+  <text x="184" y="191" class="mono" font-size="16" font-weight="700" fill="#E1141A">&gt;_</text>
+
+  <!-- Animated Typing Lines -->
+  <text x="210" y="191" class="mono" font-size="16" font-weight="600" fill="#9A0B10" clip-path="url(#clip-1)">CSE (AI &amp; DS) Student @ DSU Bangalore</text>
+  <text x="210" y="191" class="mono" font-size="16" font-weight="600" fill="#9A0B10" clip-path="url(#clip-2)">Python | C++ | SQL | Web-Dev</text>
+  <text x="210" y="191" class="mono" font-size="16" font-weight="600" fill="#9A0B10" clip-path="url(#clip-3)">Exploring AI &amp; ML</text>
+
+  <!-- Tracking Red Cursor -->
+  <rect y="175" width="9" height="20" rx="1.5" fill="#E1141A" class="cursor">
+    <animate attributeName="x" dur="12s" repeatCount="indefinite"
+      values="210; 582; 582; 210; 210; 494; 494; 210; 210; 386; 386; 210; 210"
+      keyTimes="0; 0.14; 0.27; 0.32; 0.34; 0.46; 0.60; 0.65; 0.67; 0.77; 0.93; 0.98; 1" />
+  </rect>
+
+  <!-- Bottom Accent Dots -->
+  <g>
+    <rect x="404" y="228" width="12" height="4" rx="2" fill="#F1E2DD"/>
+    <rect x="422" y="228" width="12" height="4" rx="2" fill="#F08A80"/>
+    <rect x="440" y="228" width="12" height="4" rx="2" fill="#E1141A"/>
+    <rect x="458" y="228" width="12" height="4" rx="2" fill="#9A0B10"/>
+  </g>
+</svg>
